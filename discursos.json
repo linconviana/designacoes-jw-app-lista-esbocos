@@ -1,5 +1,5 @@
 {
-    "versao": 1.2,
+    "versao": 1.3,
     "discursos": [
     {
         "numero":  1,
@@ -776,6 +776,10 @@
     {
         "numero":  194,
         "tema":  "Como a sabedoria de Deus nos ajuda"
+    },
+    {
+        "numero":  195,
+        "tema":  "Teste de aviso de atualização"
     }	
     ]
 }
